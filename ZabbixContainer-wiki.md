@@ -1,7 +1,7 @@
 Welcome to the ZabbixContainer wiki!
 
 
-> cat /etc/yum.repos.d/docker.repo
+> vi /etc/yum.repos.d/docker.repo
 ```
 [docker-repo]
 name=Docker Repo
