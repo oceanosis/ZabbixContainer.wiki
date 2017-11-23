@@ -1,6 +1,26 @@
 Welcome to the ZabbixContainer wiki!
 
+
+> cat /etc/yum.repos.d/docker.repo
+```
+[docker-repo]
+name=Docker Repo
+baseurl=https://yum.dockerproject.org/repo/main/centos/$releasever/
+enabled=1
+gpgcheck=1
+gpgkey=https://yum.dockerproject.org/gpg
+```
+
+```
+yum repolist && yum update 
+yum -y install docker-engine
+systemctl start docker
+adduser USER
+usermod -a -Gdocker USER
+su - USER
+```
 ***
+
 
 ## Pull base images
 `docker pull mysql/mysql-server`
