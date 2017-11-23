@@ -2,8 +2,11 @@ Welcome to the ZabbixContainer wiki!
 
 # Pull base images
 `docker pull mysql/mysql-server`
+
 `docker pull zabbix/zabbix-server-mysql`
+
 `docker pull zabbix/zabbix-web-nginx-mysql`
+
 `docker pull zabbix/zabbix-agent`
 
 #### Zabbix Mysql Database
