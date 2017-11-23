@@ -57,7 +57,7 @@ Welcome to the ZabbixContainer wiki!
 
 ## Zabbix Agent
 
-`docker run --name ZabbixAgent1 -e ZBX_HOSTNAME="agent1" -e ZBX_SERVER_HOST=$ZSHOST  -d zabbix/zabbix-agent`
+`docker run --name ZabbixAgent1 -p 10050:10050 -e ZBX_HOSTNAME="agent1" -e ZBX_SERVER_HOST=$ZSHOST  -d zabbix/zabbix-agent`
 
 #> docker logs ZabbixAgent1
 
